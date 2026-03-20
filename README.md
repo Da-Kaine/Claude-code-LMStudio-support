@@ -18,7 +18,7 @@ A repository for integrating LMStudio support into Claude-code environment.
 - `claide code local.bat`:Claude-code startup script using LMstudio support.
 - `README.md`:info file for github.
 
-## 📌 Notes
+## Notes
 
 - This repository is intentionally minimal; add your own scripts and docs in this folder for your local workflow.
 - If you need (Linux/Mac) shell wrapper scripts, create `.sh` versions.
